@@ -1,0 +1,471 @@
+/* ==========================================================================
+   Bright Way Capital International (Pvt) Ltd.
+   Branches Page Styles
+   ========================================================================== */
+
+/* ================= Branches Page Banner ================= */
+.page-banner--branches {
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  background-color: #062552;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(6, 37, 82, 0.92) 0%,
+      rgba(6, 37, 82, 0.78) 38%,
+      rgba(6, 37, 82, 0.34) 64%,
+      rgba(6, 37, 82, 0.14) 100%
+    ),
+    url("../../images/branches-banner.jpg");
+  background-size: cover;
+  background-position: right center;
+  background-repeat: no-repeat;
+}
+
+.page-banner--branches::after {
+  display: none;
+}
+
+.page-banner--branches .page-banner__inner {
+  max-width: 580px;
+}
+
+.page-banner--branches .page-banner__title {
+  text-shadow: 0 2px 14px rgba(3, 18, 43, 0.35);
+}
+
+.page-banner--branches .page-banner__subtitle {
+  text-shadow: 0 1px 8px rgba(3, 18, 43, 0.3);
+}
+
+/* ================= Head Office Showcase ================= */
+.hq-card {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  align-items: stretch;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.hq-card__media {
+  position: relative;
+  min-height: 340px;
+}
+
+.hq-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hq-card__content {
+  padding: 40px 42px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hq-card__title {
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+.hq-card__desc {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  margin-bottom: 24px;
+  line-height: 1.7;
+}
+
+.hq-details {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin-bottom: 28px;
+}
+
+.hq-details__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 0.94rem;
+  color: var(--color-text);
+}
+
+.hq-details__item svg {
+  width: 18px;
+  height: 18px;
+  color: var(--color-accent);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.hq-details__item a:hover {
+  color: var(--color-primary);
+}
+
+.hq-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ================= Filter & Search Toolbar ================= */
+.branch-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 36px;
+}
+
+.branch-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-btn {
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  padding: 9px 18px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background-color var(--transition), color var(--transition),
+    border-color var(--transition), transform var(--transition);
+}
+
+.filter-btn:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.filter-btn.active {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.branch-search {
+  position: relative;
+  min-width: 270px;
+  flex: 0 1 320px;
+}
+
+.branch-search svg {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 17px;
+  height: 17px;
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+.branch-search__input {
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.9rem;
+  color: var(--color-text);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding: 10px 16px 10px 42px;
+  outline: none;
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.branch-search__input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(10, 77, 162, 0.12);
+}
+
+/* ================= Branch Cards Grid ================= */
+.branches-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.branch-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--color-primary);
+  border-radius: 16px;
+  padding: 26px 24px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.branch-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+  border-top-color: var(--color-accent);
+}
+
+.branch-card.is-hidden {
+  display: none;
+}
+
+.branch-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.branch-card__region {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-primary);
+  background-color: var(--color-primary-light);
+  padding: 4px 11px;
+  border-radius: var(--radius-full);
+}
+
+.branch-card__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--color-green);
+}
+
+.branch-card__status::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-green);
+}
+
+.branch-card__name {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  margin-bottom: 14px;
+}
+
+.branch-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.branch-card__info li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+}
+
+.branch-card__info svg {
+  width: 16px;
+  height: 16px;
+  color: var(--color-accent);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.branch-card__info a {
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.branch-card__info a:hover {
+  color: var(--color-primary);
+}
+
+.branch-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-border);
+  margin-bottom: 18px;
+}
+
+.branch-card__tags span {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  background-color: var(--color-bg);
+  border: 1px solid var(--color-border);
+  padding: 3px 9px;
+  border-radius: 6px;
+}
+
+.branch-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.branch-card__action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  transition: color var(--transition);
+}
+
+.branch-card__action:hover {
+  color: var(--color-accent);
+}
+
+.branch-card__action svg {
+  width: 15px;
+  height: 15px;
+}
+
+.branches-empty {
+  display: none;
+  text-align: center;
+  padding: 48px 24px;
+  background-color: var(--color-white);
+  border: 1px dashed var(--color-border);
+  border-radius: 16px;
+  color: var(--color-text-muted);
+}
+
+.branches-empty.is-visible {
+  display: block;
+}
+
+.branches-empty strong {
+  display: block;
+  font-size: 1.05rem;
+  color: var(--color-primary-dark);
+  margin-bottom: 6px;
+}
+
+/* ================= Visiting Info Strip ================= */
+.visit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.visit-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 28px 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.visit-card__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background-color: var(--color-primary-light);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.visit-card__icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.visit-card__title {
+  font-size: 1.06rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  margin-bottom: 8px;
+}
+
+.visit-card__text {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  line-height: 1.65;
+}
+
+.cta-section--spaced {
+  padding-top: 72px;
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 1024px) {
+  .branches-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .page-banner--branches {
+    min-height: 300px;
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(6, 37, 82, 0.84) 0%,
+        rgba(6, 37, 82, 0.70) 60%,
+        rgba(6, 37, 82, 0.86) 100%
+      ),
+      url("../../images/branches-banner.jpg");
+    background-position: 65% center;
+  }
+
+  .hq-card {
+    grid-template-columns: 1fr;
+  }
+
+  .hq-card__media {
+    min-height: 240px;
+  }
+
+  .hq-card__content {
+    padding: 28px 24px;
+  }
+
+  .visit-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .branches-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .branch-search {
+    min-width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .hq-actions .btn {
+    width: 100%;
+  }
+}

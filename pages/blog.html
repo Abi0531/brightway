@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog &amp; Financial Insights | Bright Way Capital International (Pvt) Ltd.</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../assets/css/variables.css" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/pages/blog.css" />
+</head>
+<body>
+  <!-- Reusable Navbar -->
+  <div id="navbar-placeholder" data-root="../"></div>
+
+  <main>
+    <!-- ================= Page Banner ================= -->
+    <section class="page-banner page-banner--blog">
+      <div class="container">
+        <div class="page-banner__inner">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a>
+            <span>/</span>
+            <span aria-current="page">Blog</span>
+          </nav>
+          <h1 class="page-banner__title">Financial Insights &amp; News</h1>
+          <p class="page-banner__subtitle">
+            Practical money tips, SME growth strategies, women entrepreneur
+            stories, and company updates from Bright Way Capital.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Featured Article ================= -->
+    <section class="section section--white">
+      <div class="container">
+        <article class="featured-post">
+          <div class="featured-post__media">
+            <img
+              src="../assets/images/hero-finance.jpg"
+              alt="Small business owner reviewing working capital plan with a Bright Way advisor"
+              class="featured-post__image"
+            />
+            <span class="featured-post__badge">Featured Guide</span>
+          </div>
+
+          <div class="featured-post__content">
+            <div class="post-meta">
+              <span class="post-meta__cat">SME Growth</span>
+              <span>December 2026</span>
+              <span>•</span>
+              <span>4 min read</span>
+            </div>
+            <h2 class="featured-post__title">
+              5 Smart Ways Small Businesses Can Manage Working Capital Effectively
+            </h2>
+            <p class="featured-post__excerpt">
+              Healthy cash flow keeps every shop and growing enterprise moving
+              forward. Discover simple daily habits for separating personal and
+              business finances, planning seasonal stock, and choosing the right
+              repayment rhythm.
+            </p>
+            <div>
+              <button
+                type="button"
+                class="btn btn--primary"
+                data-article-id="working-capital"
+              >
+                Read Full Article
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= Latest Articles Grid ================= -->
+    <section class="section section--tinted">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Latest Stories</span>
+          <h2 class="section-title">Explore Guides &amp; Community Updates</h2>
+          <p class="section-subtitle">
+            Browse by topic to read helpful articles crafted for Sri Lankan
+            entrepreneurs, families, and borrowers.
+          </p>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="blog-filters" role="group" aria-label="Filter articles by category">
+          <button type="button" class="blog-filter-btn active" data-category="all">All Articles</button>
+          <button type="button" class="blog-filter-btn" data-category="financial-tips">Financial Tips</button>
+          <button type="button" class="blog-filter-btn" data-category="gold-loans">Gold Loans</button>
+          <button type="button" class="blog-filter-btn" data-category="sme-growth">SME Growth</button>
+          <button type="button" class="blog-filter-btn" data-category="women">Women Entrepreneurs</button>
+          <button type="button" class="blog-filter-btn" data-category="news">Company News</button>
+        </div>
+
+        <!-- Articles Grid -->
+        <div class="blog-grid">
+          <!-- Post 1 -->
+          <article class="blog-card" data-category="women">
+            <div class="blog-card__media">
+              <img
+                src="../assets/images/loan-women.jpg"
+                alt="Sri Lankan woman entrepreneur growing her handloom and tailoring business"
+                class="blog-card__image"
+              />
+            </div>
+            <div class="blog-card__body">
+              <div class="post-meta">
+                <span class="post-meta__cat">Women Entrepreneurs</span>
+                <span>Dec 2026</span>
+              </div>
+              <h3 class="blog-card__title">
+                How Women-Led Home Ventures Are Transforming Local Economies
+              </h3>
+              <p class="blog-card__excerpt">
+                From handloom studios to neighborhood bakeries, see how modest,
+                accessible credit empowers women entrepreneurs across Sri Lanka.
+              </p>
+              <button type="button" class="blog-card__read" data-article-id="women-ventures">
+                Read Article
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Post 2 -->
+          <article class="blog-card" data-category="gold-loans">
+            <div class="blog-card__media">
+              <img
+                src="../assets/images/loan-gold.jpg"
+                alt="22K Sri Lankan gold jewellery valuation on royal blue velvet tray"
+                class="blog-card__image"
+              />
+            </div>
+            <div class="blog-card__body">
+              <div class="post-meta">
+                <span class="post-meta__cat">Gold Loans</span>
+                <span>Nov 2026</span>
+              </div>
+              <h3 class="blog-card__title">
+                Everything You Should Know Before Taking a Gold Loan
+              </h3>
+              <p class="blog-card__excerpt">
+                Understand karat valuation, safe vault custody, and flexible
+                redemption options so you can unlock instant cash with peace of
+                mind.
+              </p>
+              <button type="button" class="blog-card__read" data-article-id="gold-loan-guide">
+                Read Article
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Post 3 -->
+          <article class="blog-card" data-category="financial-tips">
+            <div class="blog-card__media">
+              <img
+                src="../assets/images/about-community.jpg"
+                alt="Microfinance field officer discussing budgeting with community entrepreneurs"
+                class="blog-card__image"
+              />
+            </div>
+            <div class="blog-card__body">
+              <div class="post-meta">
+                <span class="post-meta__cat">Financial Tips</span>
+                <span>Nov 2026</span>
+              </div>
+              <h3 class="blog-card__title">
+                Building a Simple Weekly Budget for Micro-Entrepreneurs
+              </h3>
+              <p class="blog-card__excerpt">
+                A practical four-bucket approach to organizing daily earnings,
+                restocking supplies, and staying comfortably ahead on loan
+                installments.
+              </p>
+              <button type="button" class="blog-card__read" data-article-id="weekly-budget">
+                Read Article
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Post 4 -->
+          <article class="blog-card" data-category="news">
+            <div class="blog-card__media">
+              <img
+                src="../assets/images/hero-building.jpg"
+                alt="Bright Way Capital International corporate headquarters building"
+                class="blog-card__image"
+              />
+            </div>
+            <div class="blog-card__body">
+              <div class="post-meta">
+                <span class="post-meta__cat">Company News</span>
+                <span>Oct 2026</span>
+              </div>
+              <h3 class="blog-card__title">
+                Bright Way Capital Expands Doorstep Field Advisory Services
+              </h3>
+              <p class="blog-card__excerpt">
+                Our regional field officer network now reaches even more towns
+                and business centers with convenient, face-to-face consultations.
+              </p>
+              <button type="button" class="blog-card__read" data-article-id="field-advisory">
+                Read Article
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Post 5 -->
+          <article class="blog-card" data-category="sme-growth">
+            <div class="blog-card__media">
+              <img
+                src="../assets/images/services-banner.jpg"
+                alt="Customer relationship officer explaining repayment options to business owners"
+                class="blog-card__image"
+              />
+            </div>
+            <div class="blog-card__body">
+              <div class="post-meta">
+                <span class="post-meta__cat">SME Growth</span>
+                <span>Oct 2026</span>
+              </div>
+              <h3 class="blog-card__title">
+                Weekly vs. Monthly Installments: Choosing Your Best Plan
+              </h3>
+              <p class="blog-card__excerpt">
+                Learn how to match your loan repayment schedule to your shop or
+                enterprise cash flow for stress-free financial growth.
+              </p>
+              <button type="button" class="blog-card__read" data-article-id="repayment-schedule">
+                Read Article
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Post 6 -->
+          <article class="blog-card" data-category="financial-tips">
+            <div class="blog-card__media">
+              <img
+                src="../assets/images/about-banner.jpg"
+                alt="Bright Way financial advisors discussing credit growth strategies"
+                class="blog-card__image"
+              />
+            </div>
+            <div class="blog-card__body">
+              <div class="post-meta">
+                <span class="post-meta__cat">Financial Tips</span>
+                <span>Sep 2026</span>
+              </div>
+              <h3 class="blog-card__title">
+                How a Healthy Repayment Track Record Unlocks Bigger Opportunities
+              </h3>
+              <p class="blog-card__excerpt">
+                See why timely repayments build long-term financial trust and
+                help qualify your venture for higher SME expansion capital.
+              </p>
+              <button type="button" class="blog-card__read" data-article-id="credit-history">
+                Read Article
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA Banner ================= -->
+    <section class="cta-section cta-section--spaced">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-box__content">
+            <h2 class="cta-box__title">Looking For Personalized Financial Guidance?</h2>
+            <p class="cta-box__text">
+              Explore our loan products or speak directly with a Bright Way
+              Capital officer at your nearest branch.
+            </p>
+          </div>
+          <div class="cta-box__actions">
+            <a href="services.html" class="btn btn--primary">Explore Services</a>
+            <a href="contact.html" class="btn btn--outline-light">Contact Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= Article Reader Modal ================= -->
+  <div class="article-modal" id="article-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="article-modal__dialog">
+      <button type="button" class="article-modal__close" id="modal-close" aria-label="Close article">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+      <img src="" alt="" class="article-modal__image" id="modal-image" />
+      <div class="article-modal__content">
+        <div class="post-meta">
+          <span class="post-meta__cat" id="modal-category"></span>
+          <span id="modal-date"></span>
+        </div>
+        <h2 class="article-modal__title" id="modal-title"></h2>
+        <div class="article-modal__body" id="modal-body"></div>
+        <div class="article-modal__footer">
+          <a href="services.html" class="btn btn--outline-primary">View Loan Services</a>
+          <a href="contact.html" class="btn btn--primary">Talk To An Officer</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reusable Footer -->
+  <div id="footer-placeholder" data-root="../"></div>
+
+  <!-- Scripts -->
+  <script src="../assets/js/navbar.js"></script>
+  <script src="../assets/js/footer.js"></script>
+  <script src="../assets/js/blog.js"></script>
+</body>
+</html>
