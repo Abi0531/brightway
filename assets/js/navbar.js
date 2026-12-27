@@ -54,6 +54,11 @@
         }
       });
 
+      // Apply centralized company config if available
+      if (typeof window.applyBrightwayConfig === "function") {
+        window.applyBrightwayConfig(temp);
+      }
+
       // Replace placeholder directly so sticky header stays a direct child of <body>
       placeholder.replaceWith.apply(placeholder, Array.from(temp.childNodes));
     })

@@ -42,6 +42,11 @@
         });
       }
 
+      // Apply centralized company config if available
+      if (typeof window.applyBrightwayConfig === "function") {
+        window.applyBrightwayConfig(temp);
+      }
+
       placeholder.replaceWith.apply(placeholder, Array.from(temp.childNodes));
     })
     .catch(function (error) {
