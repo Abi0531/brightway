@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Bright Way Capital International (Pvt) Ltd.</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../assets/css/variables.css" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/pages/contact.css" />
+</head>
+<body>
+  <!-- Reusable Navbar -->
+  <div id="navbar-placeholder" data-root="../"></div>
+
+  <main>
+    <!-- ================= Page Banner ================= -->
+    <section class="page-banner page-banner--contact">
+      <div class="container">
+        <div class="page-banner__inner">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a>
+            <span>/</span>
+            <span aria-current="page">Contact</span>
+          </nav>
+          <h1 class="page-banner__title">Contact Us</h1>
+          <p class="page-banner__subtitle">
+            Have a question about our loans or want to speak with a Bright Way
+            Capital officer? We are here to assist you warmly and promptly.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Quick Contact Info Cards ================= -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="contact-cards-grid">
+          <article class="contact-info-card">
+            <div class="contact-info-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </div>
+            <h2 class="contact-info-card__title">Call Hotline</h2>
+            <p class="contact-info-card__text">
+              <a href="tel:+94112345678">+94 11 234 5678</a><br />
+              Direct customer care &amp; loan inquiries
+            </p>
+          </article>
+
+          <article class="contact-info-card">
+            <div class="contact-info-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"/>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+            </div>
+            <h2 class="contact-info-card__title">Email Us</h2>
+            <p class="contact-info-card__text">
+              <a href="mailto:info@brightwaycapital.lk">info@brightwaycapital.lk</a><br />
+              We reply within 1 working day
+            </p>
+          </article>
+
+          <article class="contact-info-card">
+            <div class="contact-info-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </div>
+            <h2 class="contact-info-card__title">Head Office</h2>
+            <p class="contact-info-card__text">
+              No. 124, Main Street,<br />
+              Colombo 03, Sri Lanka
+            </p>
+          </article>
+
+          <article class="contact-info-card">
+            <div class="contact-info-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <h2 class="contact-info-card__title">Office Hours</h2>
+            <p class="contact-info-card__text">
+              Mon – Fri: 8:30 AM – 5:00 PM<br />
+              Sat: 9:00 AM – 1:00 PM
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Contact Form & Map ================= -->
+    <section class="section section--tinted">
+      <div class="container contact-layout">
+        <!-- Inquiry Form -->
+        <div class="contact-form-card">
+          <span class="section-eyebrow">Send A Message</span>
+          <h2 class="contact-form-card__title">Loan &amp; General Inquiry Form</h2>
+          <p class="contact-form-card__sub">
+            Fill out the form below and our branch team will get back to you
+            with clear guidance on the right loan option.
+          </p>
+
+          <form id="contact-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="full-name" class="form-label">Full Name <span>*</span></label>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="fullName"
+                  class="form-control"
+                  placeholder="Enter your full name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="phone" class="form-label">Phone Number <span>*</span></label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  class="form-control"
+                  placeholder="e.g. 077 123 4567"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-control"
+                  placeholder="you@example.com"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="branch" class="form-label">Nearest Branch / City</label>
+                <select id="branch" name="branch" class="form-control">
+                  <option value="">Select nearest branch</option>
+                  <option value="colombo">Colombo City / Head Office</option>
+                  <option value="jaffna">Jaffna Branch</option>
+                  <option value="kilinochchi">Kilinochchi Branch</option>
+                  <option value="vavuniya">Vavuniya Branch</option>
+                  <option value="trincomalee">Trincomalee Branch</option>
+                  <option value="batticaloa">Batticaloa Branch</option>
+                  <option value="gampaha">Gampaha Branch</option>
+                  <option value="kandy">Kandy Branch</option>
+                  <option value="kurunegala">Kurunegala Branch</option>
+                  <option value="other">Other Location</option>
+                </select>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="loan-type" class="form-label">Loan Type / Subject</label>
+                <select id="loan-type" name="loanType" class="form-control">
+                  <option value="general">General Inquiry</option>
+                  <option value="microfinance">Microfinance Loans</option>
+                  <option value="gold">Gold Loans</option>
+                  <option value="sme">SME Business Loans</option>
+                  <option value="women">Women's Empowerment Loans</option>
+                </select>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="message" class="form-label">Your Message <span>*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-control"
+                  placeholder="Tell us how we can help you..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-group form-group--full form-submit-row">
+                <span class="form-note">Fields marked with * are required.</span>
+                <button type="submit" class="btn btn--primary">Send Inquiry</button>
+              </div>
+            </div>
+
+            <div id="form-feedback" class="form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <!-- Map & Direct Support -->
+        <aside class="contact-side">
+          <div class="map-card">
+            <iframe
+              class="map-card__frame"
+              title="Bright Way Capital Head Office Location Map"
+              src="https://www.google.com/maps?q=Colombo+03,+Sri+Lanka&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <div class="map-card__caption">
+              <div>
+                <strong>Bright Way Head Office</strong>
+                <span>Colombo 03, Sri Lanka</span>
+              </div>
+              <a
+                href="https://maps.google.com/?q=Colombo+03,+Sri+Lanka"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--outline-primary"
+                style="padding: 8px 16px; font-size: 0.84rem;"
+              >
+                Open Map
+              </a>
+            </div>
+          </div>
+
+          <div class="help-card">
+            <h3 class="help-card__title">Need Immediate Assistance?</h3>
+            <p class="help-card__text">
+              Speak directly with our friendly customer support team or locate
+              your nearest regional branch for same-day guidance.
+            </p>
+            <div class="help-card__actions">
+              <a href="tel:+94112345678" class="btn btn--primary">Call Now</a>
+              <a href="branches.html" class="btn btn--outline-light">View Branches</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= Frequently Asked Questions ================= -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Quick Answers</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Common questions customers ask before visiting a Bright Way Capital
+            branch.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>How quickly can my loan be approved?</summary>
+            <div class="faq-item__answer">
+              Gold Loans are evaluated and disbursed instantly on the same day.
+              Microfinance Loans and Women's Empowerment Loans are typically
+              processed within 24 to 48 hours once basic verification is complete.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What documents do I need for a Gold Loan?</summary>
+            <div class="faq-item__answer">
+              You only need your valid National Identity Card (NIC) or Passport
+              along with your 18K–24K gold jewellery items. No guarantors or
+              income proofs are required.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can a Bright Way field officer visit my shop or home?</summary>
+            <div class="faq-item__answer">
+              Yes! Call our hotline or submit the inquiry form above with your
+              town and phone number, and a field officer from your nearest
+              branch will arrange a convenient visit.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Which loan types does Bright Way Capital offer?</summary>
+            <div class="faq-item__answer">
+              We specialize in four core financial solutions: Microfinance Loans,
+              Gold Loans, SME Business Loans, and Women's Empowerment Loans.
+              Visit our <a href="services.html" style="color: var(--color-primary); font-weight: 700;">Services page</a>
+              for full details.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer -->
+  <div id="footer-placeholder" data-root="../"></div>
+
+  <!-- Scripts -->
+  <script src="../assets/js/navbar.js"></script>
+  <script src="../assets/js/footer.js"></script>
+  <script src="../assets/js/contact.js"></script>
+</body>
+</html>

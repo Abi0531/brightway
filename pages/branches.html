@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Branches | Bright Way Capital International (Pvt) Ltd.</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../assets/css/variables.css" />
+  <link rel="stylesheet" href="../assets/css/main.css" />
+  <link rel="stylesheet" href="../assets/css/components.css" />
+  <link rel="stylesheet" href="../assets/css/pages/branches.css" />
+</head>
+<body>
+  <!-- Reusable Navbar -->
+  <div id="navbar-placeholder" data-root="../"></div>
+
+  <main>
+    <!-- ================= Page Banner ================= -->
+    <section class="page-banner page-banner--branches">
+      <div class="container">
+        <div class="page-banner__inner">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a>
+            <span>/</span>
+            <span aria-current="page">Branches</span>
+          </nav>
+          <h1 class="page-banner__title">Our Branch Network</h1>
+          <p class="page-banner__subtitle">
+            Find your nearest Bright Way Capital branch across Sri Lanka for
+            warm, face-to-face financial guidance and prompt loan service.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Head Office Highlight ================= -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="hq-card">
+          <div class="hq-card__media">
+            <img
+              src="../assets/images/hero-building.jpg"
+              alt="Bright Way Capital International Head Office Building"
+              class="hq-card__image"
+            />
+          </div>
+
+          <div class="hq-card__content">
+            <span class="section-eyebrow">Head Office</span>
+            <h2 class="hq-card__title">Bright Way Capital International (Pvt) Ltd.</h2>
+            <p class="hq-card__desc">
+              Our central headquarters oversees islandwide branch operations,
+              customer care, and specialized SME &amp; microfinance support.
+            </p>
+
+            <ul class="hq-details">
+              <li class="hq-details__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span>No. 124, Main Street, Colombo 03, Sri Lanka</span>
+              </li>
+              <li class="hq-details__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <a href="tel:+94112345678">+94 11 234 5678</a>
+              </li>
+              <li class="hq-details__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+                <a href="mailto:info@brightwaycapital.lk">info@brightwaycapital.lk</a>
+              </li>
+              <li class="hq-details__item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+                <span>Mon – Fri: 8:30 AM – 5:00 PM &nbsp;|&nbsp; Sat: 9:00 AM – 1:00 PM</span>
+              </li>
+            </ul>
+
+            <div class="hq-actions">
+              <a href="tel:+94112345678" class="btn btn--primary">Call Head Office</a>
+              <a href="contact.html" class="btn btn--outline-primary">Send An Inquiry</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Branch Directory ================= -->
+    <section class="section section--tinted" id="branch-directory">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Islandwide Presence</span>
+          <h2 class="section-title">Locate A Branch Near You</h2>
+          <p class="section-subtitle">
+            Filter by province or search by city to find contact details and
+            directions to your nearest Bright Way Capital branch.
+          </p>
+        </div>
+
+        <!-- Region Filters & Search -->
+        <div class="branch-toolbar">
+          <div class="branch-filters" role="group" aria-label="Filter branches by province">
+            <button type="button" class="filter-btn active" data-filter="all">All Branches</button>
+            <button type="button" class="filter-btn" data-filter="northern">Northern</button>
+            <button type="button" class="filter-btn" data-filter="eastern">Eastern</button>
+            <button type="button" class="filter-btn" data-filter="western">Western</button>
+            <button type="button" class="filter-btn" data-filter="central">Central</button>
+            <button type="button" class="filter-btn" data-filter="north-western">North Western</button>
+          </div>
+
+          <div class="branch-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input
+              type="search"
+              id="branch-search-input"
+              class="branch-search__input"
+              placeholder="Search city or branch..."
+              aria-label="Search branch by city or name"
+            />
+          </div>
+        </div>
+
+        <!-- Branch Cards (Edit addresses & phone numbers with exact Bright Way branch details) -->
+        <div class="branches-grid">
+          <!-- Branch 1: Jaffna -->
+          <article class="branch-card" data-region="northern">
+            <div class="branch-card__top">
+              <span class="branch-card__region">Northern</span>
+              <span class="branch-card__status">Open Mon–Sat</span>
+            </div>
+            <h3 class="branch-card__name">Jaffna Branch</h3>
+            <ul class="branch-card__info">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>No. 45, Hospital Road, Jaffna</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <a href="tel:+94212221100">+94 21 222 1100</a>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Mon–Fri: 8:30 AM – 5:00 PM</span>
+              </li>
+            </ul>
+            <div class="branch-card__tags">
+              <span>Microfinance</span>
+              <span>Gold Loans</span>
+              <span>SME</span>
+              <span>Women's Loans</span>
+            </div>
+            <div class="branch-card__footer">
+              <a href="tel:+94212221100" class="branch-card__action">Call Branch</a>
+              <a href="https://maps.google.com/?q=Jaffna,+Sri+Lanka" target="_blank" rel="noopener noreferrer" class="branch-card__action">
+                Get Directions
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Branch 2: Kilinochchi -->
+          <article class="branch-card" data-region="northern">
+            <div class="branch-card__top">
+              <span class="branch-card__region">Northern</span>
+              <span class="branch-card__status">Open Mon–Sat</span>
+            </div>
+            <h3 class="branch-card__name">Kilinochchi Branch</h3>
+            <ul class="branch-card__info">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>No. 18, A9 Road, Kilinochchi Town</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <a href="tel:+94212285400">+94 21 228 5400</a>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Mon–Fri: 8:30 AM – 5:00 PM</span>
+              </li>
+            </ul>
+            <div class="branch-card__tags">
+              <span>Microfinance</span>
+              <span>Gold Loans</span>
+              <span>Women's Loans</span>
+            </div>
+            <div class="branch-card__footer">
+              <a href="tel:+94212285400" class="branch-card__action">Call Branch</a>
+              <a href="https://maps.google.com/?q=Kilinochchi,+Sri+Lanka" target="_blank" rel="noopener noreferrer" class="branch-card__action">
+                Get Directions
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Branch 3: Vavuniya -->
+          <article class="branch-card" data-region="northern">
+            <div class="branch-card__top">
+              <span class="branch-card__region">Northern</span>
+              <span class="branch-card__status">Open Mon–Sat</span>
+            </div>
+            <h3 class="branch-card__name">Vavuniya Branch</h3>
+            <ul class="branch-card__info">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>No. 72, Kandy Road, Vavuniya</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <a href="tel:+94242223310">+94 24 222 3310</a>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Mon–Fri: 8:30 AM – 5:00 PM</span>
+              </li>
+            </ul>
+            <div class="branch-card__tags">
+              <span>Microfinance</span>
+              <span>Gold Loans</span>
+              <span>SME</span>
+              <span>Women's Loans</span>
+            </div>
+            <div class="branch-card__footer">
+              <a href="tel:+94242223310" class="branch-card__action">Call Branch</a>
+              <a href="https://maps.google.com/?q=Vavuniya,+Sri+Lanka" target="_blank" rel="noopener noreferrer" class="branch-card__action">
+                Get Directions
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Branch 4: Trincomalee -->
+          <article class="branch-card" data-region="eastern">
+            <div class="branch-card__top">
+              <span class="branch-card__region">Eastern</span>
+              <span class="branch-card__status">Open Mon–Sat</span>
+            </div>
+            <h3 class="branch-card__name">Trincomalee Branch</h3>
+            <ul class="branch-card__info">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>No. 104, Central Road, Trincomalee</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <a href="tel:+94262224520">+94 26 222 4520</a>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Mon–Fri: 8:30 AM – 5:00 PM</span>
+              </li>
+            </ul>
+            <div class="branch-card__tags">
+              <span>Microfinance</span>
+              <span>Gold Loans</span>
+              <span>SME</span>
+            </div>
+            <div class="branch-card__footer">
+              <a href="tel:+94262224520" class="branch-card__action">Call Branch</a>
+              <a href="https://maps.google.com/?q=Trincomalee,+Sri+Lanka" target="_blank" rel="noopener noreferrer" class="branch-card__action">
+                Get Directions
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Branch 5: Batticaloa -->
+          <article class="branch-card" data-region="eastern">
+            <div class="branch-card__top">
+              <span class="branch-card__region">Eastern</span>
+              <span class="branch-card__status">Open Mon–Sat</span>
+            </div>
+            <h3 class="branch-card__name">Batticaloa Branch</h3>
+            <ul class="branch-card__info">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>No. 56, Trinco Road, Batticaloa</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <a href="tel:+94652226700">+94 65 222 6700</a>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Mon–Fri: 8:30 AM – 5:00 PM</span>
+              </li>
+            </ul>
+            <div class="branch-card__tags">
+              <span>Microfinance</span>
+              <span>Gold Loans</span>
+              <span>Women's Loans</span>
+            </div>
+            <div class="branch-card__footer">
+              <a href="tel:+94652226700" class="branch-card__action">Call Branch</a>
+              <a href="https://maps.google.com/?q=Batticaloa,+Sri+Lanka" target="_blank" rel="noopener noreferrer" class="branch-card__action">
+                Get Directions
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Branch 6: Colombo -->
+          <article class="branch-card" data-region="western">
+            <div class="branch-card__top">
+              <span class="branch-card__region">Western</span>
+              <span class="branch-card__status">Open Mon–Sat</span>
+            </div>
+            <h3 class="branch-card__name">Colombo City Branch</h3>
+            <ul class="branch-card__info">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>No. 124, Main Street, Colombo 03</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <a href="tel:+94112345678">+94 11 234 5678</a>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Mon–Fri: 8:30 AM – 5:00 PM</span>
+              </li>
+            </ul>
+            <div class="branch-card__tags">
+              <span>Microfinance</span>
+              <span>Gold Loans</span>
+              <span>SME</span>
+              <span>Women's Loans</span>
+            </div>
+            <div class="branch-card__footer">
+              <a href="tel:+94112345678" class="branch-card__action">Call Branch</a>
+              <a href="https://maps.google.com/?q=Colombo+03,+Sri+Lanka" target="_blank" rel="noopener noreferrer" class="branch-card__action">
+                Get Directions
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Branch 7: Gampaha -->
+          <article class="branch-card" data-region="western">
+            <div class="branch-card__top">
+              <span class="branch-card__region">Western</span>
+              <span class="branch-card__status">Open Mon–Sat</span>
+            </div>
+            <h3 class="branch-card__name">Gampaha Branch</h3>
+            <ul class="branch-card__info">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>No. 33, Colombo Road, Gampaha</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <a href="tel:+94332229140">+94 33 222 9140</a>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Mon–Fri: 8:30 AM – 5:00 PM</span>
+              </li>
+            </ul>
+            <div class="branch-card__tags">
+              <span>Microfinance</span>
+              <span>Gold Loans</span>
+              <span>SME</span>
+            </div>
+            <div class="branch-card__footer">
+              <a href="tel:+94332229140" class="branch-card__action">Call Branch</a>
+              <a href="https://maps.google.com/?q=Gampaha,+Sri+Lanka" target="_blank" rel="noopener noreferrer" class="branch-card__action">
+                Get Directions
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Branch 8: Kandy -->
+          <article class="branch-card" data-region="central">
+            <div class="branch-card__top">
+              <span class="branch-card__region">Central</span>
+              <span class="branch-card__status">Open Mon–Sat</span>
+            </div>
+            <h3 class="branch-card__name">Kandy Branch</h3>
+            <ul class="branch-card__info">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>No. 88, Peradeniya Road, Kandy</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <a href="tel:+94812234890">+94 81 223 4890</a>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Mon–Fri: 8:30 AM – 5:00 PM</span>
+              </li>
+            </ul>
+            <div class="branch-card__tags">
+              <span>Microfinance</span>
+              <span>Gold Loans</span>
+              <span>SME</span>
+              <span>Women's Loans</span>
+            </div>
+            <div class="branch-card__footer">
+              <a href="tel:+94812234890" class="branch-card__action">Call Branch</a>
+              <a href="https://maps.google.com/?q=Kandy,+Sri+Lanka" target="_blank" rel="noopener noreferrer" class="branch-card__action">
+                Get Directions
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Branch 9: Kurunegala -->
+          <article class="branch-card" data-region="north-western">
+            <div class="branch-card__top">
+              <span class="branch-card__region">North Western</span>
+              <span class="branch-card__status">Open Mon–Sat</span>
+            </div>
+            <h3 class="branch-card__name">Kurunegala Branch</h3>
+            <ul class="branch-card__info">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>No. 61, Negombo Road, Kurunegala</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <a href="tel:+94372227650">+94 37 222 7650</a>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <span>Mon–Fri: 8:30 AM – 5:00 PM</span>
+              </li>
+            </ul>
+            <div class="branch-card__tags">
+              <span>Microfinance</span>
+              <span>Gold Loans</span>
+              <span>SME</span>
+              <span>Women's Loans</span>
+            </div>
+            <div class="branch-card__footer">
+              <a href="tel:+94372227650" class="branch-card__action">Call Branch</a>
+              <a href="https://maps.google.com/?q=Kurunegala,+Sri+Lanka" target="_blank" rel="noopener noreferrer" class="branch-card__action">
+                Get Directions
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty Search State -->
+        <div class="branches-empty" id="branches-empty">
+          <strong>No matching branches found</strong>
+          <p>Try clearing your search or selecting "All Branches" above.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Visiting Info ================= -->
+    <section class="section section--white">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Before You Visit</span>
+          <h2 class="section-title">Branch Hours &amp; Customer Assistance</h2>
+        </div>
+
+        <div class="visit-grid">
+          <article class="visit-card">
+            <div class="visit-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <h3 class="visit-card__title">Standard Opening Hours</h3>
+            <p class="visit-card__text">
+              Monday – Friday: 8:30 AM to 5:00 PM<br />
+              Saturday: 9:00 AM to 1:00 PM<br />
+              Closed on Sundays &amp; Mercantile Holidays.
+            </p>
+          </article>
+
+          <article class="visit-card">
+            <div class="visit-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3 class="visit-card__title">Doorstep Field Officers</h3>
+            <p class="visit-card__text">
+              Busy running your shop or farm? Call your nearest branch and our
+              field officer will arrange a convenient doorstep consultation.
+            </p>
+          </article>
+
+          <article class="visit-card">
+            <div class="visit-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+            </div>
+            <h3 class="visit-card__title">What To Bring</h3>
+            <p class="visit-card__text">
+              Bring your valid NIC and basic income or gold details. Review our
+              full checklist on the <a href="services.html#requirements" style="color: var(--color-primary); font-weight: 700;">Services page</a>.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA Banner ================= -->
+    <section class="cta-section cta-section--spaced">
+      <div class="container">
+        <div class="cta-box">
+          <div class="cta-box__content">
+            <h2 class="cta-box__title">Can't Find A Branch In Your Town?</h2>
+            <p class="cta-box__text">
+              Contact our head office hotline — our mobile field officers serve
+              surrounding towns and villages across Sri Lanka.
+            </p>
+          </div>
+          <div class="cta-box__actions">
+            <a href="contact.html" class="btn btn--primary">Contact Us</a>
+            <a href="services.html" class="btn btn--outline-light">View Loan Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer -->
+  <div id="footer-placeholder" data-root="../"></div>
+
+  <!-- Scripts -->
+  <script src="../assets/js/navbar.js"></script>
+  <script src="../assets/js/footer.js"></script>
+  <script src="../assets/js/branches.js"></script>
+</body>
+</html>

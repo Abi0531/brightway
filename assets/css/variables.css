@@ -1,0 +1,44 @@
+/* ==========================================================================
+   Bright Way Capital International (Pvt) Ltd.
+   Brand Variables & Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Brand Colors (Matched to Brightway Logo) */
+  --color-primary: #0A4DA2;        /* Corporate Royal Blue */
+  --color-primary-dark: #073573;   /* Deep Navy Blue */
+  --color-primary-light: #EAF2FC;  /* Soft Blue Tint */
+
+  --color-accent: #E86A00;         /* Brightway Vibrant Orange */
+  --color-accent-hover: #CC5800;   /* Darker Orange Hover */
+  --color-accent-light: #FFF3E8;   /* Soft Orange Tint */
+
+  --color-gold: #F5B800;           /* Accent Highlight */
+  --color-green: #1FA637;          /* Growth / Success Accent */
+
+  /* Neutral Colors */
+  --color-white: #FFFFFF;
+  --color-bg: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-border: #E2E8F0;
+  --color-text: #1E293B;
+  --color-text-muted: #475569;
+
+  /* Typography */
+  --font-main: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+  /* Layout & Spacing */
+  --container-max: 1240px;
+  --navbar-height: 82px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-full: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(10, 77, 162, 0.06);
+  --shadow-md: 0 12px 28px rgba(15, 23, 42, 0.10);
+  --shadow-btn: 0 4px 14px rgba(232, 106, 0, 0.28);
+
+  /* Transitions */
+  --transition: 0.22s ease;
+}

@@ -1,0 +1,113 @@
+<!-- ================= Top Info Bar ================= -->
+<div class="top-bar">
+  <div class="container top-bar__inner">
+    <div class="top-bar__info">
+      <a href="tel:+94112345678" class="top-bar__item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span>+94 11 234 5678</span>
+      </a>
+
+      <a href="mailto:info@brightwaycapital.lk" class="top-bar__item top-bar__item--hide-mobile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="20" height="16" x="2" y="4" rx="2"/>
+          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+        </svg>
+        <span>info@brightwaycapital.lk</span>
+      </a>
+
+      <span class="top-bar__item top-bar__item--hide-mobile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/>
+          <polyline points="12 6 12 12 16 14"/>
+        </svg>
+        <span>Mon – Fri: 8:30 AM – 5:00 PM</span>
+      </span>
+    </div>
+  </div>
+</div>
+
+<!-- ================= Main Navbar ================= -->
+<header class="site-header">
+  <div class="container">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <!-- Brand Logo -->
+      <a href="index.html" class="navbar__brand">
+        <img
+          src="assets/images/logo.png"
+          alt="Bright Way Capital International (Pvt) Ltd. - For A Better Life"
+          class="navbar__logo"
+        />
+      </a>
+
+      <!-- Pure CSS Mobile Menu Toggle -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu" />
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <!-- Menu Links -->
+      <div class="navbar__collapse">
+        <ul class="navbar__menu">
+          <li class="navbar__item">
+            <a href="index.html" class="navbar__link" data-page="index.html">Home</a>
+          </li>
+
+          <li class="navbar__item">
+            <a href="pages/about.html" class="navbar__link" data-page="about.html">About</a>
+          </li>
+
+          <li class="navbar__item navbar__item--dropdown">
+            <a href="pages/services.html" class="navbar__link" data-page="services.html">
+              <span>Services</span>
+              <svg class="navbar__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"/>
+              </svg>
+            </a>
+            <ul class="dropdown-menu">
+              <li>
+                <a href="pages/services.html#microfinance-loans" class="dropdown-menu__link">
+                  <strong>Microfinance Loans</strong>
+                  <span>Accessible credit for individuals &amp; groups</span>
+                </a>
+              </li>
+              <li>
+                <a href="pages/services.html#gold-loans" class="dropdown-menu__link">
+                  <strong>Gold Loans</strong>
+                  <span>Instant cash with secure vault storage</span>
+                </a>
+              </li>
+              <li>
+                <a href="pages/services.html#sme-business-loans" class="dropdown-menu__link">
+                  <strong>SME Business Loans</strong>
+                  <span>Capital to grow your shop or enterprise</span>
+                </a>
+              </li>
+              <li>
+                <a href="pages/services.html#womens-empowerment-loans" class="dropdown-menu__link">
+                  <strong>Women's Empowerment Loans</strong>
+                  <span>Dedicated support for women entrepreneurs</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="navbar__item">
+            <a href="pages/branches.html" class="navbar__link" data-page="branches.html">Branches</a>
+          </li>
+
+          <li class="navbar__item">
+            <a href="pages/blog.html" class="navbar__link" data-page="blog.html">Blog</a>
+          </li>
+
+          <li class="navbar__item">
+            <a href="pages/contact.html" class="navbar__link" data-page="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>

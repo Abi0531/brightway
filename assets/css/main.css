@@ -1,0 +1,384 @@
+/* ==========================================================================
+   Bright Way Capital International (Pvt) Ltd.
+   Global Styles & Navigation Bar
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ==========================================================================
+   Top Info Bar
+   ========================================================================== */
+.top-bar {
+  background-color: var(--color-primary-dark);
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.84rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.top-bar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-height: 40px;
+  gap: 16px;
+}
+
+.top-bar__info {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.top-bar__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: color var(--transition);
+}
+
+.top-bar__item:hover {
+  color: var(--color-gold);
+}
+
+.top-bar__item svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  color: var(--color-gold);
+}
+
+/* ==========================================================================
+   Main Navigation Bar
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: var(--navbar-height);
+  gap: 24px;
+}
+
+/* Brand Logo */
+.navbar__brand {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.navbar__logo {
+  height: 66px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* Pure CSS Mobile Toggle */
+.nav-toggle {
+  display: none;
+}
+
+.nav-toggle-btn {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 42px;
+  height: 42px;
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  cursor: pointer;
+  background-color: var(--color-white);
+  transition: border-color var(--transition), background-color var(--transition);
+}
+
+.nav-toggle-btn:hover {
+  border-color: var(--color-primary);
+  background-color: var(--color-primary-light);
+}
+
+.nav-toggle-btn span {
+  display: block;
+  width: 100%;
+  height: 2.5px;
+  background-color: var(--color-primary-dark);
+  border-radius: 2px;
+  transition: transform var(--transition), opacity var(--transition);
+}
+
+/* Nav Links Wrapper */
+.navbar__collapse {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+.navbar__menu {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.navbar__item {
+  position: relative;
+}
+
+.navbar__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 10px 15px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--color-text);
+  border-radius: var(--radius-sm);
+  position: relative;
+  transition: color var(--transition), background-color var(--transition);
+}
+
+.navbar__link::after {
+  content: "";
+  position: absolute;
+  left: 15px;
+  right: 15px;
+  bottom: 4px;
+  height: 2.5px;
+  border-radius: 2px;
+  background-color: var(--color-accent);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform var(--transition);
+}
+
+.navbar__link:hover,
+.navbar__link.active {
+  color: var(--color-primary);
+}
+
+.navbar__link:hover::after,
+.navbar__link.active::after {
+  transform: scaleX(1);
+}
+
+.navbar__chevron {
+  width: 15px;
+  height: 15px;
+  transition: transform var(--transition);
+}
+
+.navbar__item--dropdown:hover .navbar__chevron {
+  transform: rotate(180deg);
+}
+
+/* Services Dropdown Menu */
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  min-width: 240px;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  padding: 8px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  transition: opacity var(--transition), transform var(--transition), visibility var(--transition);
+}
+
+/* Invisible hover bridge so dropdown stays open when moving cursor */
+.dropdown-menu::before {
+  content: "";
+  position: absolute;
+  top: -14px;
+  left: 0;
+  right: 0;
+  height: 14px;
+}
+
+.navbar__item--dropdown:hover .dropdown-menu,
+.navbar__item--dropdown:focus-within .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-menu__link {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.dropdown-menu__link strong {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.dropdown-menu__link span {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.dropdown-menu__link:hover {
+  background-color: var(--color-primary-light);
+}
+
+.dropdown-menu__link:hover strong {
+  color: var(--color-primary);
+}
+
+/* ==========================================================================
+   Responsive Design (Tablet & Mobile)
+   ========================================================================== */
+@media (max-width: 1080px) {
+  .navbar__link {
+    padding: 10px 10px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 900px) {
+  .top-bar__info {
+    gap: 12px;
+    font-size: 0.78rem;
+  }
+
+  .top-bar__item--hide-mobile {
+    display: none;
+  }
+
+  .navbar {
+    min-height: 74px;
+    flex-wrap: wrap;
+    padding: 8px 0;
+  }
+
+  .navbar__logo {
+    height: 56px;
+  }
+
+  .nav-toggle-btn {
+    display: inline-flex;
+  }
+
+  .navbar__collapse {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    flex: none;
+    padding: 16px 0 20px;
+    border-top: 1px solid var(--color-border);
+    gap: 16px;
+  }
+
+  .nav-toggle:checked~.navbar__collapse {
+    display: flex;
+  }
+
+  /* Hamburger to X animation */
+  .nav-toggle:checked+.nav-toggle-btn span:nth-child(1) {
+    transform: translateY(7.5px) rotate(45deg);
+  }
+
+  .nav-toggle:checked+.nav-toggle-btn span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .nav-toggle:checked+.nav-toggle-btn span:nth-child(3) {
+    transform: translateY(-7.5px) rotate(-45deg);
+  }
+
+  .navbar__menu {
+    flex-direction: column;
+    align-items: stretch;
+    margin: 0;
+    gap: 4px;
+  }
+
+  .navbar__link {
+    padding: 12px 14px;
+    justify-content: space-between;
+  }
+
+  .navbar__link::after {
+    display: none;
+  }
+
+  .navbar__link.active,
+  .navbar__link:hover {
+    background-color: var(--color-primary-light);
+  }
+
+  .dropdown-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    border: none;
+    border-left: 3px solid var(--color-accent);
+    border-radius: 0;
+    margin: 4px 0 8px 16px;
+    padding: 4px 0 4px 8px;
+    background-color: var(--color-bg);
+  }
+
+  .dropdown-menu::before {
+    display: none;
+  }
+}
